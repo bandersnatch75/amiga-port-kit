@@ -1,5 +1,6 @@
 # Every variant compared to the pixel
 
+- The method: `~/Projets/atari-port-kit/techniques/reference-renderers.md`.
 - The source game's Python reference renderer (the Falcon's `track_ref.py`) run at the Amiga's
   view and detail, compared to the Amiga's capture through the palette table: 0 pixels differ
   (`check_track.py`; `trackcheck.sh` runs the 20 tracks after each renderer change). Without

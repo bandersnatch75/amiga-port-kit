@@ -1,6 +1,7 @@
 # Front to back with a span buffer
 
-The Falcon's renderer (`render.i`, FTB) is kept on the Amiga: sections drawn near to far, each
+The method itself: `~/Projets/atari-port-kit/techniques/visibility-order.md`. The Falcon's
+renderer (`render.i`, FTB) is kept on the Amiga: sections drawn near to far, each
 row keeps the intervals already covered, a new span writes only the gaps; the sky is written
 only where the last frame had geometry (each pixel written once a frame). Exact against the
 Falcon's reference (0 pixels differ).

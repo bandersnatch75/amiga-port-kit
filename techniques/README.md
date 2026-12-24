@@ -5,9 +5,14 @@ One file per technique, with the figures that decided it on the Amiga. Figures: 
 cycle exact: never a speed from them). Source of everything so far: Velocity AGA
 (`~/Projets/velocity-amiga`, `docs/measures.md` and its git history, 2026-12-13 to 12-20).
 
-What does not depend on the machine (the 3D pipeline: transform, projection, near clipping,
-sorting by sections, meshes, Python reference renderers) is described once in the Falcon kit,
-where it was born (`~/Projets/atari-port-kit`); these files say only what changes on the Amiga.
+What does not depend on the machine is described once in the Falcon kit, where it was born;
+these files say only what changes on the Amiga:
+- `~/Projets/atari-port-kit/techniques/3d-pipeline.md`: transform (fixed point 1.14), projection, near clipping, guard band;
+- `~/Projets/atari-port-kit/techniques/visibility-order.md`: painter's order, front to back with a span buffer, depth sorting;
+- `~/Projets/atari-port-kit/techniques/meshes-converters.md`: mesh formats and their Python converters;
+- `~/Projets/atari-port-kit/techniques/reference-renderers.md`: Python reference renderers compared to the pixel.
+The Falcon's own figures for the same techniques (true colour, DSP) are in the other files of
+`~/Projets/atari-port-kit/techniques/`: compare, never copy them here.
 
 | technique | one line | machines |
 |---|---|---|
