@@ -11,6 +11,7 @@ for the Atari Falcon / TT / CT60 is `~/Projets/atari-port-kit`.
 | `new-port.sh` | creates a project from the template |
 | `template/` | the skeleton of a project: system base (`amiga.i`), demo loop, c2p, LZB, captures, FS-UAE scripts, tools, template docs |
 | `modules/` | code proven in a port but still tied to it (music, effects, palette reduction, Falcon to Amiga) |
+| `techniques/` | the rendering techniques tried on the Amiga: figures, what was kept, what was abandoned and why |
 | `house/` | how our games are presented (publisher logo, screen order, icons, readme, release, videos) |
 | `skill/amiga-port/` | Claude Code skill (linked into `~/.claude/skills/amiga-port`) |
 | `CHANGELOG.md` | history of the kit |

@@ -1,5 +1,11 @@
 # History of the kit
 
+## 0.2 (2026-12-24)
+- `techniques/`: the rendering techniques of Velocity AGA, one file each, with the figures
+  that decided them on the cycle-exact A1200, what was kept and what was abandoned (pixel
+  output, span buffer, detail, Gouraud / textures / horizon, copper effects, HUD sprites,
+  films, menu objects, checking). What does not depend on the machine stays in the Falcon kit.
+
 ## 0.1 (2026-12-24)
 - First version, from Velocity AGA 0.9.7 (`~/Projets/velocity-amiga`), on the model of the
   atari-port-kit but kept in four places from the start: `template/` (system code and tools),

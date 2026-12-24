@@ -8,7 +8,10 @@ description: Method and skeleton to bring a game to the Amiga AGA (a plain A1200
 The kit is in `~/Projets/amiga-port-kit` (git repository). **Read `FRAMEWORK.md`** before
 proposing an organisation, an engine or an optimisation: it holds the principles, the figures
 measured on the cycle-exact A1200 and the traps already met (Velocity AGA). How our games are
-presented (logo, screens, icons, readme, release): `house/README.md`.
+presented (logo, screens, icons, readme, release): `house/README.md`. Rendering techniques
+already tried on the Amiga, with their figures (c2p or planes, span buffer, detail, Gouraud,
+textures, copper effects, sprites, films, menu objects): **read `techniques/README.md`
+before choosing or optimising a renderer**.
 
 ## New project
 1. Ask (if missing): title, the source (one of our Falcon / PC games, or an original to port),
@@ -37,4 +40,4 @@ presented (logo, screens, icons, readme, release): `house/README.md`.
 ## Evolving the kit
 Something reusable (code, script, tool, trap, figure): code into `template/` (tested in a
 project made by `new-port.sh`), a port's code into `modules/`, a rule into `FRAMEWORK.md` with
-its source, presentation into `house/`; a line in `CHANGELOG.md`.
+its source, a technique's variants and figures into `techniques/`, presentation into `house/`; a line in `CHANGELOG.md`.

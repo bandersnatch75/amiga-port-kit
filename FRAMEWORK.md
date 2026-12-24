@@ -77,6 +77,7 @@ tools/venv/bin/python tools-py/shot.py emu/hd/SHOT.BIN shots/demo.png
   BPLCON4 for their colours, BPLCON2 for their priority.
 
 ## 4. Rendering: figures for the choice (plain A1200)
+Each technique in detail (variants, figures, kept / abandoned): `techniques/README.md`.
 | | time |
 |---|---|
 | fill 8 planes 320x176 (move.l) | 9.3 ms (6 MB/s) |
@@ -166,4 +167,5 @@ tools/venv/bin/python tools-py/shot.py emu/hd/SHOT.BIN shots/demo.png
 When a piece of work produces something reusable (base code, script, tool, trap, figure):
 code into `template/` (tested in a project made by `new-port.sh`: `make`, DEMOCHK on a1200 and
 030, `TWICE=1 scripts/wbtest.sh DEMOCHK`), a port's code still tied to it into `modules/`,
-knowledge into this file with its source, presentation into `house/`; a line in `CHANGELOG.md`.
+knowledge into this file with its source, a rendering technique's variants and figures into
+`techniques/`, presentation into `house/`; a line in `CHANGELOG.md`.

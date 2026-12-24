@@ -4,9 +4,13 @@ Framework to bring games to the Amiga AGA (see `README.md`, `FRAMEWORK.md`). Exp
 choices to the owner in French. Everything in the kit (code, comments, docs, commit messages)
 is in English, plain ASCII.
 
-- Four places, kept apart: `template/` (generic, tested system code and tools, no game's
-  name), `modules/` (a port's code still tied to it), `house/` (how our games are presented),
-  `FRAMEWORK.md` (rules, each with its source in parentheses: project and version).
+- Five places, kept apart: `template/` (generic, tested system code and tools, no game's
+  name), `modules/` (a port's code still tied to it), `techniques/` (rendering techniques on
+  the Amiga: variants, figures, kept / abandoned and why), `house/` (how our games are
+  presented), `FRAMEWORK.md` (rules, each with its source in parentheses: project and version).
+- `techniques/` holds only what is the Amiga's: what does not depend on the machine (the 3D
+  pipeline, meshes, reference renderers) is in the Falcon kit, linked, not copied. After each
+  port, add its figures and decisions there.
 - `template/` is copied as it is by `new-port.sh`: every change there must be **tested in a
   created project** (scratchpad: `TOOLS=~/Projets/velocity-amiga ./new-port.sh <folder>
   "Test"`, then `make`, `scripts/uae.sh DEMOCHK a1200` and `030`, the PNG read,
