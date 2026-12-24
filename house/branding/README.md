@@ -1,7 +1,7 @@
 # Branding: Bandersnatch Games
 
 The fictional publisher of our original games (not of the ports of existing games). The
-owner's logos (2026-10-31), the same files as in `~/Projets/atari-port-kit/branding`.
+owner's logos (2026-10-31), the same files as in `~/Projets/atari-port-kit/house/branding`.
 
 | file | use |
 |---|---|

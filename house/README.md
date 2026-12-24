@@ -36,5 +36,5 @@ kit has the same rules, `~/Projets/atari-port-kit`: keep the two in step).
   zip as an asset, notes in English, never a draft left behind.
 
 ## YouTube videos
-The owner's preferences and tools are in the Falcon kit, `modules/youtube-video/youtube-video.md`
+The owner's preferences and tools are in the Falcon kit, `house/youtube-video/youtube-video.md`
 (read it before any video; an Amiga film follows the same rules, recorded from FS-UAE).
